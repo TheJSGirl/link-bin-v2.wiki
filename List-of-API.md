@@ -12,7 +12,11 @@
   - ``` POST /api/v2/users```
   - ``` PATCH /api/v2/users/:id```
   - ``` DELETE /api/v2/users/:id```
-* api/v2/links
+  - ``` GET /api/v2/links```
+  - ``` POST /api/v2/links```
+  - ``` GET /api/v2/links/:id```
+  - ``` PATCH /api/v2/links/:id```
+  - ``` DELETE /api/v2/links/:id```
 
 **TODO**
 
