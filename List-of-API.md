@@ -13,3 +13,15 @@
   - ``` PATCH /api/v2/users/:id```
   - ``` DELETE /api/v2/users/:id```
 * api/v2/links
+
+**TODO**
+List API endpoints to be added:
+- ```POST links/:linkId/comments``` : adding a comment to a link
+- ```GET links/linkId/comments``` : to get the list of comments on a link
+- ```DELETE links/linkId/comments/:commentId : delete a comment on a link
+
+
+
+
+
+
