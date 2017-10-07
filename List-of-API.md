@@ -17,9 +17,9 @@
 **TODO**
 
 List API endpoints to be added:
-- ```POST links/:linkId/comments``` : adding a comment to a link```
-- ```GET links/linkId/comments``` : to get the list of comments on a link```
-- ```DELETE links/linkId/comments/:commentId : delete a comment on a link```
+- ```POST links/:linkId/comments``` : adding a comment to a link
+- ```GET links/linkId/comments``` : to get the list of comments on a link
+- ```DELETE links/linkId/comments/:commentId``` : delete a comment on a link
 
 
 
